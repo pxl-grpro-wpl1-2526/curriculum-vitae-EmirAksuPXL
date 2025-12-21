@@ -80,6 +80,16 @@
     background-color: #ff9800;
 }
 
+.werkItem {
+    padding: 1rem;
+    border-left: 4px solid #00bcd4;
+    background-color: #f9f9f9;
+    transition: all 0.3s ease;
+}
+
+.item {
+    margin-bottom: 30px;
+}
 
 
 
