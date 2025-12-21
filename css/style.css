@@ -304,7 +304,14 @@ h3 {
     transform: translateY(-3px);
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
+.mobile-layout {
+    display: none;
+}
 
+
+.desktop-tabel {
+    display: table;
+}
 
 
 
