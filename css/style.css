@@ -90,6 +90,35 @@
 .item {
     margin-bottom: 30px;
 }
+.footer {
+    width: 100%;
+    max-width: 1000px;
+    background-color: #0097a7;
+    color: white;
+    padding: 1.5rem 2rem;
+    box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.footerContent {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    gap: 1rem;
+}
+
+.footerLinks {
+    text-align: left;
+    font-weight: bold;
+}
+
+.footerMidden {
+    text-align: center;
+    font-style: italic;
+}
+
+.footerRechts {
+    text-align: right;
+}
 
 
 
