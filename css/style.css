@@ -3,12 +3,30 @@
     margin: 0;
     padding: 0;
 }
+body {
+
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    padding: 2rem 1rem;
+    line-height: 1.6;
+}
+main {
+
+
+    padding: 2rem 1rem;
+
+
+}
 
 .cvContainer {
-
+    width: 100%;
+    max-width: 1000px;
     background-color: white;
 
     box-shadow: 0 4px 12px rgba(0, 0, 0, 1);
+    padding: 0 1rem 0 0;
+
+    margin-bottom: 2rem;
 
 
 
@@ -36,6 +54,93 @@
     object-fit: cover;
     border-radius: 10px;
 }
+h1 {
+
+    font-size: 1.8rem;
+    margin: 0 auto 10px auto;
+
+}
+
+h2 {
+    color: #0094a7;
+    border-bottom: 3px solid #00bcd4;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+h3 {
+
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #1a1a1a;
+
+
+}
+.infoRij {
+
+
+    font-size: 1rem;
+    font-weight: bold;
+    margin-bottom: 0.75rem;
+    text-transform: uppercase;
+
+
+}
+.tekstBeschrijving {
+
+    font-size: 1rem;
+    margin-top: 10px;
+    line-height: 1.6;
+
+
+
+}
+.sectieContainer {
+
+
+    padding: 1rem 0;
+    gap: 0.7rem;
+    transition: transform 0.3s ease;
+
+
+}
+.itemHeader {
+
+    margin-bottom: 5px;
+
+}
+
+
+.itemPeriode {
+
+    font-size: 0.75rem;
+    font-weight: bold;
+    color: #666;
+
+}
+
+.werkfunctie {
+
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    margin-top: 2px;
+    color: #0097a7;
+
+
+}
+.terugnaarBoven {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.5rem 1rem;
+    background-color: #00838f;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
 
 .cvFoto:hover {
     box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3);
