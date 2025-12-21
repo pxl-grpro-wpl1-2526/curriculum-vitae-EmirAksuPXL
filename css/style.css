@@ -3,6 +3,40 @@
     margin: 0;
     padding: 0;
 }
+
+.cvContainer {
+
+    background-color: white;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 1);
+
+
+
+}
+.linksKollom {
+
+    background-color: #00bcd4;
+    padding: 10px;
+}
+
+.cvFoto {
+    display: block;
+    width: 200px;
+    height: 250px;
+    border-radius: 10px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin: 0 auto 30px auto;
+}
+
+.fotoinhoud {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
 .cvFoto:hover {
     box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3);
     transform: translateY(-5px);
@@ -119,6 +153,25 @@
 .footerRechts {
     text-align: right;
 }
+
+.sectieContainer:hover {
+    transform: translateX(5px);
+}
+.werkItem:hover {
+    background-color: #e0f7fa;
+    border-left-color: #0097a7;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 1);
+}
+.footer:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 2);
+}
+.terugnaarBoven:hover {
+    background-color: #006064;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
 
 
 
